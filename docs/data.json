@@ -879,33 +879,22 @@
   ],
   "tenders": [
     {
-      "id": "4f9640a0a4fa1c0d5a63d7e9ef6c6fa3",
+      "id": "bd4e0031a5b2fb3423059070255c9281",
       "country": "Djibouti",
-      "title": "RÉPUBLIQUE DE DJIBOUTI Unité – Égalité – Paix Portail Officiel des Marchés Publics Commission Nationale des Marchés Publics Sombre Commission National",
+      "title": "RÉPUBLIQUE DE DJIBOUTI Unité – Égalité – Paix Portail Officiel des Marchés Publics Commission Nationale des Marchés Publics Sombre Portail Officiel de",
       "url": "https://marchespublics.gouv.dj/",
-      "detected_at": "2026-11-29T16:52:56.178549",
+      "detected_at": "2026-11-30T21:07:45.268674",
       "matched_keywords": [
         "montant a"
       ],
       "confidence": 85.0
     },
     {
-      "id": "508532732b22ea8dc2e1b06b82e292a2",
-      "country": "Île Maurice",
-      "title": "e-PROCUREMENT SYSTEM OF GOVERNMENT OF MAURITIUS Sign up Login Help Desk Email:eprocdesk@govmu.org 29/11/2026 08:53 PM MUT A+ A A- Home About e-Procure",
-      "url": "https://eproc.publicprocurement.govmu.org/login",
-      "detected_at": "2026-11-29T16:53:39.702264",
-      "matched_keywords": [
-        "isd"
-      ],
-      "confidence": 85.0
-    },
-    {
-      "id": "92e783b41713712dd6a0afbf04130f2c",
+      "id": "c041dcf25cbf189bf1774655c38cdf10",
       "country": "GIZ - Germany",
       "title": "Vergabemarktplatz Seite drucken Startseite Login Vergabestellen Kontakt Nutzungsbedingungen Bekanntmachungen finden Anmelden Registrierung Erweiterte ",
       "url": "https://ausschreibungen.giz.de/Satellite/company/welcome.do",
-      "detected_at": "2026-11-29T16:53:53.353770",
+      "detected_at": "2026-11-30T21:08:39.458114",
       "matched_keywords": [
         "nexus"
       ],
@@ -913,6 +902,6 @@
     }
   ],
   "baseline_detections": {},
-  "last_updated": "2026-11-29T16:54:08.751092",
-  "new_tenders_count": 3
+  "last_updated": "2026-11-30T21:08:54.669550",
+  "new_tenders_count": 2
 }
