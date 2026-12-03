@@ -879,22 +879,11 @@
   ],
   "tenders": [
     {
-      "id": "1be69ce63e745917ad9f1b946d52fb2e",
-      "country": "Djibouti",
-      "title": "RÉPUBLIQUE DE DJIBOUTI Unité – Égalité – Paix Portail Officiel des Marchés Publics Commission Nationale des Marchés Publics Sombre Portail Officiel de",
-      "url": "https://marchespublics.gouv.dj/",
-      "detected_at": "2026-12-02T05:38:30.697472",
-      "matched_keywords": [
-        "montant a"
-      ],
-      "confidence": 85.0
-    },
-    {
-      "id": "80b5212ad642b85a8b962bda8e4c8925",
+      "id": "01cb1b10b4838859850c767c1409f74a",
       "country": "AFD - France",
       "title": "Agence Française de Développement Membres : commencez votre session English Español Français Accueil Consulter les avis Recherche Tous les pays États-",
       "url": "https://afd.dgmarket.com/tenders/brandedNoticeList.do",
-      "detected_at": "2026-12-02T05:39:22.109760",
+      "detected_at": "2026-12-03T10:05:56.256065",
       "matched_keywords": [
         "public financial management"
       ],
@@ -902,6 +891,6 @@
     }
   ],
   "baseline_detections": {},
-  "last_updated": "2026-12-02T05:39:38.886663",
-  "new_tenders_count": 2
+  "last_updated": "2026-12-03T10:06:13.475599",
+  "new_tenders_count": 1
 }
