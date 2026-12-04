@@ -879,18 +879,51 @@
   ],
   "tenders": [
     {
-      "id": "01cb1b10b4838859850c767c1409f74a",
+      "id": "0fff24e8212e290807fcbe901d62a305",
+      "country": "Djibouti",
+      "title": "RÉPUBLIQUE DE DJIBOUTI Unité – Égalité – Paix Portail Officiel des Marchés Publics Commission Nationale des Marchés Publics Sombre Portail Officiel de",
+      "url": "https://marchespublics.gouv.dj/",
+      "detected_at": "2026-12-04T16:49:57.767101",
+      "matched_keywords": [
+        "montant a"
+      ],
+      "confidence": 85.0
+    },
+    {
+      "id": "d67cc4414afef966b43aa2ff3889da8b",
+      "country": "World Bank",
+      "title": "News & Events Work With Us What We Do This page in: EN dropdown Procurement Notices PROCUREMENT Subscribe to receive email alerts for new procurement ",
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement?srce=both",
+      "detected_at": "2026-12-04T16:50:50.920277",
+      "matched_keywords": [
+        "public financial management"
+      ],
+      "confidence": 85.0
+    },
+    {
+      "id": "fe198423c848449bfc2524af1d474cb1",
       "country": "AFD - France",
       "title": "Agence Française de Développement Membres : commencez votre session English Español Français Accueil Consulter les avis Recherche Tous les pays États-",
       "url": "https://afd.dgmarket.com/tenders/brandedNoticeList.do",
-      "detected_at": "2026-12-03T10:05:56.256065",
+      "detected_at": "2026-12-04T16:50:51.526413",
       "matched_keywords": [
         "public financial management"
+      ],
+      "confidence": 85.0
+    },
+    {
+      "id": "2b518348f68804c89089493fe015bb13",
+      "country": "GIZ - Germany",
+      "title": "Vergabemarktplatz Seite drucken Startseite Login Vergabestellen Kontakt Nutzungsbedingungen Bekanntmachungen finden Anmelden Registrierung Erweiterte ",
+      "url": "https://ausschreibungen.giz.de/Satellite/company/welcome.do",
+      "detected_at": "2026-12-04T16:50:52.166635",
+      "matched_keywords": [
+        "revenue authority"
       ],
       "confidence": 85.0
     }
   ],
   "baseline_detections": {},
-  "last_updated": "2026-12-03T10:06:13.475599",
-  "new_tenders_count": 1
+  "last_updated": "2026-12-04T16:51:01.119097",
+  "new_tenders_count": 4
 }
