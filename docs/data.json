@@ -879,40 +879,40 @@
   ],
   "tenders": [
     {
-      "id": "f9cdf3787e901ad8a3319c9f30e2133f",
+      "id": "21092cbe89a388af267917998efbfd12",
+      "country": "Dominican Republic",
+      "title": "Home I want to join! Requests Search Statistics Annual Purchasing Plan Public Supplier Search Login➙Contract Notice Management Back All Search for Con",
+      "url": "https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/Index",
+      "detected_at": "2026-12-07T21:39:58.451216",
+      "matched_keywords": [
+        "drm"
+      ],
+      "confidence": 85.0
+    },
+    {
+      "id": "79d6c851df7b5af568e8a5083dff1c86",
       "country": "Djibouti",
       "title": "RÉPUBLIQUE DE DJIBOUTI Unité – Égalité – Paix Portail Officiel des Marchés Publics Commission Nationale des Marchés Publics Sombre Portail Officiel de",
       "url": "https://marchespublics.gouv.dj/",
-      "detected_at": "2026-12-06T16:57:25.268193",
+      "detected_at": "2026-12-07T21:40:15.492931",
       "matched_keywords": [
         "montant a"
       ],
       "confidence": 85.0
     },
     {
-      "id": "fe26bbd12ea56859388268620e2a52b1",
+      "id": "318df91e68808838781ce3c7d5638625",
       "country": "GIZ - Germany",
       "title": "Vergabemarktplatz Seite drucken Startseite Login Vergabestellen Kontakt Nutzungsbedingungen Bekanntmachungen finden Anmelden Registrierung Erweiterte ",
       "url": "https://ausschreibungen.giz.de/Satellite/company/welcome.do",
-      "detected_at": "2026-12-06T16:58:15.683322",
+      "detected_at": "2026-12-07T21:41:06.642117",
       "matched_keywords": [
         "revenue authority"
-      ],
-      "confidence": 85.0
-    },
-    {
-      "id": "cbcc1375d152c562e25af67fd1e9b3ac",
-      "country": "AFD - France",
-      "title": "Agence Française de Développement Membres : commencez votre session English Español Français Accueil Consulter les avis Recherche Tous les pays États-",
-      "url": "https://afd.dgmarket.com/tenders/brandedNoticeList.do",
-      "detected_at": "2026-12-06T16:58:15.899626",
-      "matched_keywords": [
-        "public financial management"
       ],
       "confidence": 85.0
     }
   ],
   "baseline_detections": {},
-  "last_updated": "2026-12-06T16:58:32.458205",
+  "last_updated": "2026-12-07T21:41:33.204634",
   "new_tenders_count": 3
 }
