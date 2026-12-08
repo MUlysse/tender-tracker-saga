@@ -879,33 +879,44 @@
   ],
   "tenders": [
     {
-      "id": "21092cbe89a388af267917998efbfd12",
+      "id": "87f07ddf84b0c0887eef210765061680",
       "country": "Dominican Republic",
       "title": "Home I want to join! Requests Search Statistics Annual Purchasing Plan Public Supplier Search Login➙Contract Notice Management Back All Search for Con",
       "url": "https://comunidad.comprasdominicana.gob.do/Public/Tendering/ContractNoticeManagement/Index",
-      "detected_at": "2026-12-07T21:39:58.451216",
+      "detected_at": "2026-12-08T20:12:50.962174",
       "matched_keywords": [
         "drm"
       ],
       "confidence": 85.0
     },
     {
-      "id": "79d6c851df7b5af568e8a5083dff1c86",
+      "id": "b162401f0bcbc63cc3e843928addfac9",
       "country": "Djibouti",
       "title": "RÉPUBLIQUE DE DJIBOUTI Unité – Égalité – Paix Portail Officiel des Marchés Publics Commission Nationale des Marchés Publics Sombre Portail Officiel de",
       "url": "https://marchespublics.gouv.dj/",
-      "detected_at": "2026-12-07T21:40:15.492931",
+      "detected_at": "2026-12-08T20:13:09.004376",
       "matched_keywords": [
         "montant a"
       ],
       "confidence": 85.0
     },
     {
-      "id": "318df91e68808838781ce3c7d5638625",
+      "id": "3edd00a0ddf7fb63c8cf771222be2d18",
+      "country": "Île Maurice",
+      "title": "e-PROCUREMENT SYSTEM OF GOVERNMENT OF MAURITIUS Sign up Login Help Desk Email:eprocdesk@govmu.org 09/12/2026 12:13 AM MUT A+ A A- Home About e-Procure",
+      "url": "https://eproc.publicprocurement.govmu.org/login",
+      "detected_at": "2026-12-08T20:13:53.943411",
+      "matched_keywords": [
+        "isd"
+      ],
+      "confidence": 85.0
+    },
+    {
+      "id": "52cb76720830c3b1f6bec1b43b895e59",
       "country": "GIZ - Germany",
       "title": "Vergabemarktplatz Seite drucken Startseite Login Vergabestellen Kontakt Nutzungsbedingungen Bekanntmachungen finden Anmelden Registrierung Erweiterte ",
       "url": "https://ausschreibungen.giz.de/Satellite/company/welcome.do",
-      "detected_at": "2026-12-07T21:41:06.642117",
+      "detected_at": "2026-12-08T20:14:05.122455",
       "matched_keywords": [
         "revenue authority"
       ],
@@ -913,6 +924,6 @@
     }
   ],
   "baseline_detections": {},
-  "last_updated": "2026-12-07T21:41:33.204634",
-  "new_tenders_count": 3
+  "last_updated": "2026-12-08T20:14:18.543238",
+  "new_tenders_count": 4
 }
