@@ -879,29 +879,40 @@
   ],
   "tenders": [
     {
-      "id": "d6c9818a9055dfcfda5758bed8991464",
+      "id": "c44f573cd536d01cad1a864212cd53cf",
+      "country": "Togo",
+      "title": "+228 91 06 88 07 contact@marchespublicstogo.com PORTAIL DES MARCHÉS PUBLICS DU TOGO ACCUEIL PRIX DES ANNONCES CONSULTATIONS EMPLOIS FORMATIONS PRESTAT",
+      "url": "https://marchespublicstogo.com/",
+      "detected_at": "2026-12-13T23:40:18.649011",
+      "matched_keywords": [
+        "isd"
+      ],
+      "confidence": 85.0
+    },
+    {
+      "id": "80d813931e6d87007473a93c44388c1c",
       "country": "Djibouti",
       "title": "RÉPUBLIQUE DE DJIBOUTI Unité – Égalité – Paix Portail Officiel des Marchés Publics Commission Nationale des Marchés Publics Sombre Portail Officiel de",
       "url": "https://marchespublics.gouv.dj/",
-      "detected_at": "2026-12-12T23:56:16.682253",
+      "detected_at": "2026-12-13T23:40:19.562089",
       "matched_keywords": [
         "montant a"
       ],
       "confidence": 85.0
     },
     {
-      "id": "1d109a8ab328727651e4522fb97cb5dc",
-      "country": "World Bank",
-      "title": "News & Events Work With Us What We Do This page in: EN dropdown Procurement Notices PROCUREMENT Subscribe to receive email alerts for new procurement ",
-      "url": "https://projects.worldbank.org/en/projects-operations/procurement?srce=both",
-      "detected_at": "2026-12-12T23:57:19.322229",
+      "id": "73efe6b6d112a87532fd57266453e416",
+      "country": "Indonésie",
+      "title": "Verifikasi Singkat: Kami Sedang Memastikan Anda Manusia Asli! Kami sedang melakukan pemeriksaan keamanan singkat pada browser Anda untuk memastikan An",
+      "url": "https://inaproc.id/en",
+      "detected_at": "2026-12-13T23:41:04.165904",
       "matched_keywords": [
-        "drm"
+        "isd"
       ],
       "confidence": 85.0
     }
   ],
   "baseline_detections": {},
-  "last_updated": "2026-12-12T23:57:44.100968",
-  "new_tenders_count": 2
+  "last_updated": "2026-12-13T23:41:34.334673",
+  "new_tenders_count": 3
 }
