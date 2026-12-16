@@ -879,29 +879,18 @@
   ],
   "tenders": [
     {
-      "id": "1cb440ca741d8ca928c2d1443869312e",
+      "id": "e8825d1a2273a4b2477fc6a0ca248468",
       "country": "Djibouti",
       "title": "RÉPUBLIQUE DE DJIBOUTI Unité – Égalité – Paix Portail Officiel des Marchés Publics Commission Nationale des Marchés Publics Sombre Portail Officiel de",
       "url": "https://marchespublics.gouv.dj/",
-      "detected_at": "2026-12-15T04:52:35.527588",
+      "detected_at": "2026-12-16T03:38:16.483352",
       "matched_keywords": [
         "montant a"
-      ],
-      "confidence": 85.0
-    },
-    {
-      "id": "773676b58a4de5ab2519184bfb361721",
-      "country": "World Bank",
-      "title": "News & Events Work With Us What We Do This page in: EN dropdown Procurement Notices PROCUREMENT Subscribe to receive email alerts for new procurement ",
-      "url": "https://projects.worldbank.org/en/projects-operations/procurement?srce=both",
-      "detected_at": "2026-12-15T04:53:24.669700",
-      "matched_keywords": [
-        "public financial management"
       ],
       "confidence": 85.0
     }
   ],
   "baseline_detections": {},
-  "last_updated": "2026-12-15T04:53:43.451845",
-  "new_tenders_count": 2
+  "last_updated": "2026-12-16T03:39:25.727963",
+  "new_tenders_count": 1
 }
