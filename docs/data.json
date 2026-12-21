@@ -879,40 +879,18 @@
   ],
   "tenders": [
     {
-      "id": "79e515de05ef212f06ad5392599f2b35",
+      "id": "85eb39d0f4c66b4259577f80401eebcf",
       "country": "Djibouti",
       "title": "RÉPUBLIQUE DE DJIBOUTI Unité – Égalité – Paix Portail Officiel des Marchés Publics Commission Nationale des Marchés Publics Sombre Portail Officiel de",
       "url": "https://marchespublics.gouv.dj/",
-      "detected_at": "2026-12-20T14:17:38.852435",
+      "detected_at": "2026-12-21T17:46:55.629894",
       "matched_keywords": [
         "montant a"
-      ],
-      "confidence": 85.0
-    },
-    {
-      "id": "0697dc6e1f3b383e806f206df2a8efba",
-      "country": "Île Maurice",
-      "title": "e-PROCUREMENT SYSTEM OF GOVERNMENT OF MAURITIUS Sign up Login Help Desk Email:eprocdesk@govmu.org 20/12/2026 06:18 PM MUT A+ A A- Home About e-Procure",
-      "url": "https://eproc.publicprocurement.govmu.org/login",
-      "detected_at": "2026-12-20T14:18:22.251058",
-      "matched_keywords": [
-        "isd"
-      ],
-      "confidence": 85.0
-    },
-    {
-      "id": "3ec236e4dcfaf4f9fb5bd80adedac8a4",
-      "country": "Indonésie",
-      "title": "Verifikasi Singkat: Kami Sedang Memastikan Anda Manusia Asli! Kami sedang melakukan pemeriksaan keamanan singkat pada browser Anda untuk memastikan An",
-      "url": "https://inaproc.id/en",
-      "detected_at": "2026-12-20T14:18:28.165954",
-      "matched_keywords": [
-        "isd"
       ],
       "confidence": 85.0
     }
   ],
   "baseline_detections": {},
-  "last_updated": "2026-12-20T14:18:50.532299",
-  "new_tenders_count": 3
+  "last_updated": "2026-12-21T17:48:04.615395",
+  "new_tenders_count": 1
 }
