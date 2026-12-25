@@ -879,22 +879,22 @@
   ],
   "tenders": [
     {
-      "id": "c7735b8479ba50d8dbb9caf22f47121e",
+      "id": "a5948ece4aa618828eb69632cfc72f58",
       "country": "Djibouti",
       "title": "RÉPUBLIQUE DE DJIBOUTI Unité – Égalité – Paix Portail Officiel des Marchés Publics Commission Nationale des Marchés Publics Sombre Portail Officiel de",
       "url": "https://marchespublics.gouv.dj/",
-      "detected_at": "2026-12-24T15:36:25.092368",
+      "detected_at": "2026-12-25T15:37:51.253704",
       "matched_keywords": [
         "montant a"
       ],
       "confidence": 85.0
     },
     {
-      "id": "d51820d344400876e6626d393d67f190",
+      "id": "9dfcfc7b8341c598b55ef5ef141048b0",
       "country": "Île Maurice",
-      "title": "e-PROCUREMENT SYSTEM OF GOVERNMENT OF MAURITIUS Sign up Login Help Desk Email:eprocdesk@govmu.org 24/12/2026 07:37 PM MUT A+ A A- Home About e-Procure",
+      "title": "e-PROCUREMENT SYSTEM OF GOVERNMENT OF MAURITIUS Sign up Login Help Desk Email:eprocdesk@govmu.org 25/12/2026 07:38 PM MUT A+ A A- Home About e-Procure",
       "url": "https://eproc.publicprocurement.govmu.org/login",
-      "detected_at": "2026-12-24T15:37:12.415584",
+      "detected_at": "2026-12-25T15:38:35.360887",
       "matched_keywords": [
         "isd"
       ],
@@ -902,6 +902,6 @@
     }
   ],
   "baseline_detections": {},
-  "last_updated": "2026-12-24T15:37:49.551333",
+  "last_updated": "2026-12-25T15:39:13.122977",
   "new_tenders_count": 2
 }
