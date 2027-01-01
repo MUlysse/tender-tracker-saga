@@ -879,29 +879,18 @@
   ],
   "tenders": [
     {
-      "id": "14bd3231b4d5b43ae1faca939ecdb635",
+      "id": "654f8c52198f13ada14c7582f81aa92d",
       "country": "Djibouti",
       "title": "RÉPUBLIQUE DE DJIBOUTI Unité – Égalité – Paix Portail Officiel des Marchés Publics Commission Nationale des Marchés Publics Sombre Portail Officiel de",
       "url": "https://marchespublics.gouv.dj/",
-      "detected_at": "2026-12-31T16:14:10.754846",
+      "detected_at": "2027-01-01T16:31:48.257818",
       "matched_keywords": [
         "montant a"
-      ],
-      "confidence": 85.0
-    },
-    {
-      "id": "d2a7b192e4becafa0f28f1c870919652",
-      "country": "Ghana",
-      "title": "GHANEPS Ghana Electronic Procurement System Homepage About User Guides Help Contact Us 16:14:17 GMT Search: Select Tenders Organisation APP Advanced S",
-      "url": "https://www.ghaneps.gov.gh/epps/quickSearchAction.do?searchSelect=1",
-      "detected_at": "2026-12-31T16:14:24.422961",
-      "matched_keywords": [
-        "revenue authority"
       ],
       "confidence": 85.0
     }
   ],
   "baseline_detections": {},
-  "last_updated": "2026-12-31T16:15:14.792303",
-  "new_tenders_count": 2
+  "last_updated": "2027-01-01T16:33:02.614935",
+  "new_tenders_count": 1
 }
