@@ -879,11 +879,11 @@
   ],
   "tenders": [
     {
-      "id": "654f8c52198f13ada14c7582f81aa92d",
+      "id": "6f6e84786c569eb48cd3d046e5e9dcbf",
       "country": "Djibouti",
       "title": "RÉPUBLIQUE DE DJIBOUTI Unité – Égalité – Paix Portail Officiel des Marchés Publics Commission Nationale des Marchés Publics Sombre Portail Officiel de",
       "url": "https://marchespublics.gouv.dj/",
-      "detected_at": "2027-01-01T16:31:48.257818",
+      "detected_at": "2027-01-02T15:15:12.018462",
       "matched_keywords": [
         "montant a"
       ],
@@ -891,6 +891,6 @@
     }
   ],
   "baseline_detections": {},
-  "last_updated": "2027-01-01T16:33:02.614935",
+  "last_updated": "2027-01-02T15:16:13.448845",
   "new_tenders_count": 1
 }
